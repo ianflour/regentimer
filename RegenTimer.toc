@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Regen Timer
+## Notes: Shows how long until full mana regeneration resumes (five second rule). Movable in Edit Mode.
+## Author: Florian Lambrecht
+## Version: 1.0.0
+## SavedVariables: RegenTimerDB
+
+RegenTimer.lua
